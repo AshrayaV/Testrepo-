@@ -1,3 +1,4 @@
 # Testrepo-
 First repo on git, primarily to learn and explore <br>
-Auhtor: Ashraya 
+Auhtor: Ashraya Verma
+
